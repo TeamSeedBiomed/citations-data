@@ -1118,24 +1118,6 @@
     "sortKey": 202406
   },
   {
-    "type": "article",
-    "key": "Park_2024",
-    "title": "Discovering cyclic causal models in psychological research",
-    "volume": "2",
-    "issn": "2976-937X",
-    "url": "http://dx.doi.org/10.56296/aip00012",
-    "doi": "10.56296/aip00012",
-    "number": "1",
-    "journal": "advances.in/psychology",
-    "publisher": "Advances.in Ltd.",
-    "author": "<b>{Park, Kyuri}</b> and Waldorp, Lourens J. and Ryan, Oisín",
-    "year": "2024",
-    "pages": "e72425",
-    "yearNum": 2024,
-    "monthNum": 6,
-    "sortKey": 202406
-  },
-  {
     "type": "misc",
     "key": "https://doi.org/10.48550/arxiv.2411.01201",
     "doi": "10.48550/ARXIV.2411.01201",
@@ -1219,6 +1201,25 @@
     "yearNum": 2024,
     "monthNum": 5,
     "sortKey": 202405
+  },
+  {
+    "type": "article",
+    "key": "Park_2024",
+    "title": "Discovering cyclic causal models in psychological research",
+    "volume": "2",
+    "issn": "2976-937X",
+    "url": "http://dx.doi.org/10.56296/aip00012",
+    "doi": "10.56296/aip00012",
+    "number": "1",
+    "journal": "advances.in/psychology",
+    "publisher": "Advances.in Ltd.",
+    "author": "<b>{Park, Kyuri}</b> and Waldorp, Lourens J. and Ryan, Oisín",
+    "year": "2024",
+    "month": "Apr",
+    "pages": "e72425",
+    "yearNum": 2024,
+    "monthNum": 4,
+    "sortKey": 202404
   },
   {
     "type": "article",
