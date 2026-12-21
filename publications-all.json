@@ -1403,7 +1403,7 @@
   {
     "type": "article",
     "key": "Haselager_2023",
-    "title": "In Vitro 3D Spheroid Culture System Displays Sustained T Cell-dependent CLL Proliferation and Survival",
+    "title": "In Vitro 3D Spheroid Culture System Displays Sustained T Cell‐dependent CLL Proliferation and Survival",
     "volume": "7",
     "issn": "2572-9241",
     "url": "http://dx.doi.org/10.1097/hs9.0000000000000938",
@@ -1414,7 +1414,6 @@
     "author": "<b>{Haselager, Marco V.}</b> and van Driel, Bianca F. and Perelaer, Eduard and de Rooij, Dennis and Lashgari, Danial and Loos, Remco and Kater, Arnon P. and Moerland, Perry D. and Eldering, Eric",
     "year": "2023",
     "month": "Aug",
-    "pages": "e938",
     "yearNum": 2023,
     "monthNum": 8,
     "sortKey": 202308
