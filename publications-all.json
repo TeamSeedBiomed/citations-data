@@ -312,6 +312,22 @@
   },
   {
     "type": "article",
+    "key": "Dai_2026",
+    "title": "Preoperative atrial electrophysiology in pediatric tetralogy of Fallot compared with ventricular septal defect",
+    "issn": "1547-5271",
+    "url": "http://dx.doi.org/10.1016/j.hrthm.2026.08.052",
+    "doi": "10.1016/j.hrthm.2026.08.052",
+    "journal": "Heart Rhythm",
+    "publisher": "Elsevier BV",
+    "author": "Dai, Lixia and Zhang, Can and Ramdat Misier, Nawin L. and Linderhof, Manouk H.C. and Nguyen, Hoang and van Leeuwen, Wouter J. and van de Woestijne, Pieter and <b>{Yildirim, Vehpi}</b> and van Schie, Mathijs S. and van den Bosch, Annemien E. and Taverne, Yannick J.H.J. and de Groot, Natasja M.S.",
+    "year": "2026",
+    "month": "Sept",
+    "yearNum": 2026,
+    "monthNum": 6,
+    "sortKey": 202606
+  },
+  {
+    "type": "article",
     "key": "Zhang_2026",
     "title": "Risk factors of atrial fibrillation progression in patients with congenital heart disease",
     "issn": "1861-0692",
